@@ -11,7 +11,16 @@ Portfolio: https://harshsinghportfolio.github.io/
 | Scan Chain, Fault & Vector Collapsing | 4-bit scan chain, stuck-at fault equivalence, vector collapsing, ATPG | [Project details](https://harshsinghportfolio.github.io/scan-chain-fault-collapsing.html) | [GitHub](https://github.com/harshsinghportfolio/dft-scan-chain-fault-vector-collapsing) |
 | Scan Sequence Compaction & ATPG | 6-bit scan chain, scan-sequence optimization, ATPG and sequential fault simulation | [Project details](https://harshsinghportfolio.github.io/scan-sequence-atpg.html) | [GitHub](https://github.com/harshsinghportfolio/dft-scan-sequence-atpg-compaction) |
 
-Tools: Verilog, Python, Linux/Ubuntu, Cadence Genus/Modus workflow (licensed run pending). Reference-model reports are provided; these are not commercial tool coverage results.
+Tools: Verilog, Python, Linux/Ubuntu and Cadence Genus/Modus workflow (licensed run pending). Both Icarus Verilog RTL simulations are verified on Ubuntu GitHub Actions. Reference fault-model scores are separate from fault-free RTL sequence pass rates.
+
+## Verified simulation evidence
+
+| DFT project | RTL clocks passed | State / scan-out mismatches | Python modeled fault coverage | Waveform and score |
+|---|---:|---:|---:|---|
+| 4-bit Fault & Vector Collapsing | 24/24 (100%) | 0 | 34/36 (94.44%) | [Waveform](fault-collapsing-waveform.svg) · [Score report](https://github.com/harshsinghportfolio/dft-scan-chain-fault-vector-collapsing/blob/main/waveform_report.json) |
+| 6-bit Scan Sequence & ATPG | 31/31 (100%) | 0 | 48/48 (100%) | [Waveform](sequence-atpg-waveform.svg) · [Score report](https://github.com/harshsinghportfolio/dft-scan-sequence-atpg-compaction/blob/main/waveform_report.json) |
+
+Actual VCD traces, simulator logs and verification reports are also available in the individual repositories. No licensed Cadence Modus execution is claimed.
 
 ## Website
 
