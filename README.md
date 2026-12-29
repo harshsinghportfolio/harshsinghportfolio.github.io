@@ -2,7 +2,7 @@
 
 Personal engineering portfolio focused on Design for Testability (DFT), semiconductor test engineering, digital logic and verification.
 
-**Portfolio:** https://harshsinghengr.github.io/
+**Portfolio:** https://harshsinghportfolio.github.io/
 
 ## Engineering highlights
 
