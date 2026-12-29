@@ -2,20 +2,24 @@
 
 Personal engineering portfolio focused on Design for Testability (DFT), semiconductor test engineering, digital logic and verification.
 
-**Portfolio:** https://harshsinghportfolio.github.io/
+Portfolio: https://harshsinghportfolio.github.io/
 
-## Engineering highlights
+## DFT projects
 
-| Project | Technical focus | Tools |
-| --- | --- | --- |
-| ATPG, Scan Chain Insertion & Pattern Optimization | Scan chain configuration, stuck-at and transition fault patterns, pattern compaction, fault simulation and scan-shift validation | Synopsys DFT Compiler, TetraMAX, Verilog, VCS |
-| UART Controller Design & Functional Verification | Configurable baud rate, TX/RX framing and functional verification with testbenches | Verilog HDL, Xilinx ISE 14.7, ISim |
+| Project | Technical focus | Project page | Source repository |
+|---|---|---|---|
+| Scan Chain, Fault & Vector Collapsing | 4-bit scan chain, stuck-at fault equivalence, vector collapsing, ATPG | [Project details](https://harshsinghportfolio.github.io/scan-chain-fault-collapsing.html) | [GitHub](https://github.com/harshsinghportfolio/dft-scan-chain-fault-vector-collapsing) |
+| Scan Sequence Compaction & ATPG | 6-bit scan chain, scan-sequence optimization, ATPG and sequential fault simulation | [Project details](https://harshsinghportfolio.github.io/scan-sequence-atpg.html) | [GitHub](https://github.com/harshsinghportfolio/dft-scan-sequence-atpg-compaction) |
 
-The experience section covers my DFT training at Pine Academy, industrial training, electrical engineering work and robotics leadership. The Founder & Innovation Vision section is explicitly a future direction rather than a claim of an established company.
+Tools: Verilog, Python, Linux/Ubuntu, Cadence Genus/Modus workflow (licensed run pending). Reference-model reports are provided; these are not commercial tool coverage results.
 
 ## Website
 
-An interactive semiconductor-inspired 3D world built with HTML, CSS and JavaScript. Each station opens project details, experience, technical skills or education. Use the navigation buttons, map, camera controls and guided tour to explore. The bundled résumé omits my personal mobile number.
+An interactive semiconductor-inspired 3D world built with HTML, CSS and JavaScript. Navigate using the stations, map, camera controls and guided tour. The downloadable public résumé omits my personal mobile number.
+
+## ChipSetU
+
+[Early-stage ChipSetU learning-platform prototype](https://chipsetu.netlify.app/).
 
 ## Contact
 
